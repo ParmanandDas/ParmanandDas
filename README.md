@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Parmanand<br>💻 Software Engineer | Backend Development Enthusiast<br>🚀 Skilled in JavaScript, SQL, MERN stack<br>📊 Currently working as a Data Analyst at Esyasoft<br>🌱 Always learning and building real-world projects<br>
+👋 Hi, I’m Parmanand<br>💻 Software Engineer | Full Stack Development Enthusiast<br>🚀 Skilled in JavaScript, SQL, MERN stack<br>📊 Currently working as a Data Analyst at Esyasoft<br>🌱 Always learning and building real-world projects<br>
 
 
 ## 🌐 Socials:
